@@ -12,39 +12,78 @@
 
 Comprehensive enterprise web platform and digital solutions portal for a premier authorized business software dealer, ERP implementation partner, and IT Annual Maintenance Contract (AMC) solutions provider headquartered in **Dubai, United Arab Emirates**.
 
-The platform is engineered to support thousands of corporate enterprise clients across the Middle East, delivering real-time solution matrices, certified partner ecosystems, interactive tax assessment engines, and direct consulting consultation funnels.
-
----
-
-## 🌐 Live Corporate Website
+The platform is engineered to support corporate enterprise clients across the Middle East, delivering real-time solution matrices, certified partner ecosystems, interactive tax assessment engines, and direct consulting consultation funnels.
 
 🌍 **[Launch Live Corporate Web Platform](https://www.penieltech.com/)**
 
 ---
 
+## 🏛️ Platform Architecture & Legacy SEO Routing
+
+```mermaid
+flowchart TD
+    Visitor["Enterprise Client / Search Engine"] --> Edge["Cloudflare Edge (SSL/TLS + Caching)"]
+    Edge --> Router["React 19 SPA + Legacy Route Adapter"]
+
+    Router -->|"Clean Routes (/erp, /vat)"| CoreModules
+    Router -->|"Legacy .php URLs (/contact.php, /careers.php)"| SEOBridge["Zero-404 SEO Authority Preserver"]
+    SEOBridge --> CoreModules
+
+    subgraph CoreModules["Interactive Enterprise Modules"]
+        TaxEngines["UAE VAT (5%) & Corporate Tax (Law No. 47) Calculators"]
+        ERPMatrix["Tier-1 / Mid-Market / SME ERP Comparison Switcher"]
+        PartnerGrid["Certified Partner & IT AMC Infrastructure Grid"]
+        I18n["Bilingual English / Arabic Switcher"]
+    end
+
+    CoreModules --> Funnel["Consultation & Demo Booking Funnels"]
+```
+
+---
+
+## 🧮 UAE Tax Computation Engine Flow
+
+Algorithmic implementation conforming to **UAE Federal Decree-Law No. 47** and **5% Value Added Tax** regulations:
+
+```mermaid
+flowchart LR
+    Input["Enter Profit / Invoice Amount (AED)"] --> Mode{"Select Tax Mode"}
+    Mode -->|"UAE VAT (5%)"| VatType{"Inclusive or Exclusive?"}
+    VatType -->|"Exclusive"| VatAdd["Tax = Amount * 0.05"]
+    VatType -->|"Inclusive"| VatExtract["Tax = Amount - (Amount / 1.05)"]
+
+    Mode -->|"UAE Corporate Tax"| Threshold{"Taxable Profit <= AED 375,000?"}
+    Threshold -->|"Yes"| ZeroRate["0% Tax (AED 0)"]
+    Threshold -->|"No"| NinePercent["9% on (Profit - 375,000)"]
+```
+
+---
+
 ## 🚀 Key Engineering & Architecture Highlights
 
-### 1. Modern Frontend Architecture
+### 1. Modern Frontend Architecture & Legacy SEO Preservation
 - **Tech Stack:** Engineered with **React 19**, **TypeScript**, and **Tailwind CSS** for ultra-responsive rendering, strict type-safety, and modular component boundaries.
-- **Legacy Route Preservation:** Implemented specialized routing adapters ensuring legacy .php URL structures (e.g., `/careers.php`, `/contact.php`) resolve without breaking Google search authority, backlinks, or historical organic indexing.
+- **Legacy Route Preservation:** Implemented specialized routing adapters ensuring legacy `.php` URL structures (e.g., `/careers.php`, `/contact.php`) resolve without breaking Google search authority, backlinks, or historical organic indexing.
 
 ### 2. Interactive Financial & Tax Calculators
 - **Live UAE VAT Calculator:** Interactive tax computation engine processing 5% Value Added Tax across inclusive and exclusive transaction amounts.
-- **UAE Corporate Tax Calculator:** Algorithmic calculation conforming to UAE Federal Decree-Law No. 47 (0% threshold up to AED 375,000, 9% standard corporate tax on taxable profits exceeding AED 375,000).
+- **UAE Corporate Tax Calculator:** Algorithmic calculation conforming to UAE Federal Decree-Law No. 47 (`0%` threshold up to `AED 375,000`, `9%` standard corporate tax on taxable profits exceeding `AED 375,000`).
 
 ### 3. ERP Solution Switching Matrix
-- Dynamic interactive product comparison switcher showcasing enterprise resource planning platforms:
-  - **Tier-1 Enterprise:** Oracle Fusion, Microsoft Dynamics 365, SAP Business One, Oracle NetSuite.
-  - **Mid-Market & Cloud:** Elate ERP, ERPNext, Odoo, Zoho ERP.
-  - **SME Accounting:** TallyPrime ERP, Intuit QuickBooks, Sage 50.
-- Federal Tax Authority (FTA) PEPPOL & PINT-AE e-Invoicing compliance documentation.
+- Dynamic interactive product comparison switcher covering:
+
+| Segment | Supported Enterprise Software | Target Focus |
+|:--|:--|:--|
+| **Tier-1 Enterprise** | Oracle Fusion, Microsoft Dynamics 365, SAP Business One, Oracle NetSuite | Multi-entity governance, supply chain, global finance |
+| **Mid-Market & Cloud** | Elate ERP, ERPNext, Odoo, Zoho ERP | Modular operations, custom workflows, cloud scaling |
+| **SME Accounting & e-Invoicing** | TallyPrime ERP, Intuit QuickBooks, Sage 50 | FTA PEPPOL & PINT-AE e-Invoicing compliance |
 
 ### 4. Certified Partner Ecosystem & IT AMC Support Grid
 - Automated marquee showcasing certified partner accreditations (Intuit QuickBooks Premier Reseller, Tally 5-Star Partner, Microsoft, Sage, Oracle, Fortinet, 3CX).
 - Detailed IT Infrastructure and AMC matrices covering structured cabling, server administration, biometric attendance hardware, and firewall configurations.
 
 ### 5. Multilingual Localization & Accessibility
-- Seamless Arabic (عربي) and English interface architecture.
+- Seamless **Arabic (عربي)** and **English** interface architecture.
 - WCAG AA contrast compliance, fast responsive layouts, and interactive consultation scheduling modals.
 
 ---
@@ -52,7 +91,7 @@ The platform is engineered to support thousands of corporate enterprise clients 
 ## 🛠️ Technology Stack
 
 | Layer | Technologies |
-|---|---|
+|:--|:--|
 | **Frontend Framework** | React 19, TypeScript, Vite |
 | **Styling & Design** | Tailwind CSS, PostCSS, Responsive 12-Column Grid |
 | **Enterprise Integrations** | ERP Product Matrices, Live Tax Computation Engines, Lead Capture Funnels |
