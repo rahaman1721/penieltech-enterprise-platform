@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="Enterprise ERP &amp; UAE Tax Platform" />
+</div>
+
 # Enterprise ERP Solutions & Corporate Web Platform
 
 [![Live Site](https://img.shields.io/badge/Live-Corporate_Portal-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.penieltech.com/)
