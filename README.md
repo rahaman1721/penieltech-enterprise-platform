@@ -131,8 +131,7 @@ flowchart LR
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#FullStackDeveloper #React19 #TypeScript #EnterpriseERP #UAEVAT #DubaiTech #UAEJobs #SaudiArabiaJobs #GCCJobs #ChennaiJobs #SingaporeJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: FullStackDeveloper, React19, TypeScript, EnterpriseERP, UAEVAT, DubaiTech, UAEJobs, SaudiArabiaJobs, GCCJobs, ChennaiJobs, SingaporeJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
