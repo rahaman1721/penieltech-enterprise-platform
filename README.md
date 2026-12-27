@@ -22,6 +22,15 @@ The platform is engineered to support corporate enterprise clients across the Mi
 
 ---
 
+## 📸 Live Corporate Platform Preview
+
+<div align="center">
+  <img src="docs/screenshots/01-penieltech-portal.png" alt="Penieltech Live Enterprise Portal (Dubai, UAE)" width="820" />
+  <p><sub><b>Peniel Technology LLC Live Corporate Portal</b> — Enterprise Accounting, ERP &amp; UAE E-Invoicing Solutions across Dubai, UAE &amp; MENA</sub></p>
+</div>
+
+---
+
 ## 🏛️ Platform Architecture & Legacy SEO Routing
 
 ```mermaid
