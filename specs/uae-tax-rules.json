@@ -1,0 +1,19 @@
+{
+  "jurisdiction": "United Arab Emirates",
+  "currency": "AED",
+  "vat": {
+    "standardRatePercent": 5,
+    "zeroRatedCategories": ["qualified_exports", "international_transport"]
+  },
+  "corporateTax": {
+    "legislation": "UAE Federal Decree-Law No. 47",
+    "zeroBracketLimitAed": 375000,
+    "standardRateAboveLimitPercent": 9
+  },
+  "legacySeoRedirects": {
+    "/contact.php": "/contact",
+    "/careers.php": "/careers",
+    "/erp.php": "/erp",
+    "/vat.php": "/vat"
+  }
+}
